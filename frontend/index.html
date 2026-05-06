@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment Workflow & Submission Tracking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Assignment Workflow & Submission Tracking</h1>
+      <p>Manage assignments and track student submissions with deadlines.</p>
+    </header>
+
+    <section class="card form-card">
+      <h2>Create Assignment</h2>
+      <form id="assignment-form">
+        <label>
+          Title
+          <input type="text" id="title" required />
+        </label>
+        <label>
+          Subject
+          <input type="text" id="subject" required />
+        </label>
+        <label>
+          Due Date
+          <input type="date" id="dueDate" required />
+        </label>
+        <button type="submit">Create Assignment</button>
+      </form>
+      <div id="assignment-message" class="message"></div>
+    </section>
+
+    <section class="assignments-section">
+      <h2>Assignments</h2>
+      <div id="assignments-list" class="assignments-list"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

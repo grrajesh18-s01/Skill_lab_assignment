@@ -1,0 +1,16 @@
+{
+  "name": "assignment-workflow-tracker",
+  "version": "1.0.0",
+  "description": "Mini assignment workflow and submission tracking system",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.4",
+    "mongoose": "^7.5.2"
+  }
+}
